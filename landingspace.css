@@ -1,0 +1,15 @@
+.landing {
+  height: 100vh;
+  background-image: url("./asserts/pexels-element5-1470171.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+}
